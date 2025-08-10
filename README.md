@@ -1,32 +1,9 @@
 # Employee Management System
 
 A clean, user-friendly web application built with **Python** and **Flask** to manage employer records. It offers complete **CRUD (Create, Read, Update, Delete)** operations through a responsive interface.
-
-![demo](https://github.com/bharathkukka/Employer-Management-System/blob/91a9d71f0305d402c307e49b6787affbb67ae43b/Data/dashboard.png)
----
-
-## 🚀 Key Features
-
-* **Dashboard Overview**
-  View all employee records in a centralized, organized table.
-
-* **Add Employers**
-  Quickly add new employee with essential details: name, company, email, and contact information.
-  
-![add](https://github.com/bharathkukka/Employer-Management-System/blob/91a9d71f0305d402c307e49b6787affbb67ae43b/Data/addemployee.png)
-
-* **Edit Records**
-  Seamlessly update existing employee information.
-
-* **Delete Employers**
-  Remove records with a built-in confirmation step to prevent mistakes.
-
-![demo](https://github.com/bharathkukka/Employer-Management-System/blob/91a9d71f0305d402c307e49b6787affbb67ae43b/Data/employeeadded.png)
-  
-* **Dynamic Search**
-  Instantly filter employers by name, company, or email.
-
-![search](https://github.com/bharathkukka/Employer-Management-System/blob/91a9d71f0305d402c307e49b6787affbb67ae43b/Data/search.png)  
+**Screenshots**
+<img width="1919" height="900" alt="Create or edit" src="https://github.com/user-attachments/assets/22582611-f637-4568-b56e-3501ab02780d" />
+<img width="1919" height="902" alt="home Screen" src="https://github.com/user-attachments/assets/4d0a5c84-f07e-408c-a73a-d1521e208c1f" />
 
 * **Flash Notifications**
   Receive instant feedback after creating, updating, or deleting records.
